@@ -1,110 +1,148 @@
-# 🩺 Skin Disease Detection AI
+# Explainable AI for Skin Lesion Detection
 
-An AI-powered skin disease detection system that uses **deep learning** and **computer vision** to classify skin diseases from images. The project is designed to support early screening and AI research by providing fast and reliable predictions. **This tool is intended for educational and research purposes only and should not be used as a substitute for professional medical diagnosis.**
+## Overview
 
----
+Explainable AI for Skin Lesion Detection is a deep learning–based web application that assists in the early detection of skin lesions from dermoscopic images. The system classifies skin lesions using a trained deep learning model and provides visual explanations of its predictions to improve transparency and user trust.
 
-## 🚀 Features
-
-* Deep learning-based skin disease classification
-* Image upload and prediction
-* Confidence score for each prediction
-* Image preprocessing for improved accuracy
-* Easy-to-use interface
-* Scalable architecture for adding new disease classes
+This project combines image classification with Explainable AI (XAI) techniques, enabling users to understand why the model arrived at a particular prediction.
 
 ---
 
-## 🛠️ Technologies Used
+## Features
+
+* Skin lesion image classification
+* Explainable AI visualization for predictions
+* User-friendly web interface
+* Deep learning–based prediction engine
+* Fast image inference
+* Easy deployment and extension
+
+---
+
+## Tech Stack
+
+### Frontend
+
+* HTML
+* CSS
+* JavaScript
+
+### Backend
 
 * Python
-* TensorFlow / PyTorch
-* OpenCV
+* Flask
+
+### AI & Machine Learning
+
+* TensorFlow / Keras
 * NumPy
-* Flask / Streamlit (Optional)
-* HTML, CSS, JavaScript (Optional)
+* OpenCV
+* Pillow
+
+### Explainable AI
+
+* Grad-CAM (or your chosen XAI method)
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
-Skin-Disease-Detection-AI/
-│── dataset/
-│── models/
-│── notebooks/
-│── src/
-│── static/
-│── templates/
-│── app.py
-│── requirements.txt
-│── README.md
+Explainable-AI-Skin-Lesion/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── models/
+├── static/
+├── templates/
+├── uploads/
+├── utils/
+└── ...
 ```
 
 ---
 
-## ⚙️ Installation
+## Installation
 
-1. Clone the repository:
-
-```bash
-git clone https://github.com/balanarayanaa-k/Skin-Disease-Detection-AI.git
-```
-
-2. Navigate to the project folder:
+### Clone the repository
 
 ```bash
-cd Skin-Disease-Detection-AI
+git clone https://github.com/balanarayanaa-k/AI-Skin-Detection.git
 ```
 
-3. Install dependencies:
+### Navigate to the project
+
+```bash
+cd AI-Skin-Detection
+```
+
+### Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-4. Run the application:
+---
+
+## Running the Application
+
+Start the Flask server:
 
 ```bash
 python app.py
 ```
 
----
+Open your browser and visit:
 
-## 📊 Dataset
-
-Train the model using a publicly available skin disease dataset such as:
-
-* HAM10000
-* ISIC Archive
-* DermNet Dataset
-
-> Ensure you have the necessary permissions and follow the dataset's license before using it.
+```text
+http://127.0.0.1:5000
+```
 
 ---
 
-## 🎯 Applications
+## Model
 
-* Early skin disease screening
-* AI and healthcare research
-* Medical image classification
-* Deep learning education
-* Computer vision projects
+The trained model file is **not included** in this repository because it exceeds GitHub's file size limit.
 
----
+Place the trained model in:
 
-## ⚠️ Disclaimer
+```text
+models/
+```
 
-This project is developed for **research, educational, and demonstration purposes only**. It is **not a medical device** and should **not** be used for clinical diagnosis or treatment. Always consult a qualified healthcare professional for medical advice.
+Expected filename:
 
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to fork the repository, create a new branch, and submit a pull request.
+```text
+skin_lesion_model.keras
+```
 
 ---
 
-## 📜 License
+## Dataset
 
-This project is released under the **MIT License**.
+This project is trained using publicly available skin lesion datasets (for example, ISIC/HAM10000). The dataset is not included in this repository due to its size.
+
+---
+
+## Future Improvements
+
+* Support additional skin diseases
+* Improve classification accuracy
+* Deploy using Docker
+* Cloud deployment
+* Mobile application integration
+* Real-time camera support
+* Enhanced Explainable AI visualizations
+
+---
+
+## License
+
+This project is licensed under the MIT License.
+
+---
+
+## Disclaimer
+
+This application is intended for educational and research purposes only. It is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical decisions.
